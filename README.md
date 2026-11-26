@@ -14,5 +14,5 @@
 
 <div align="center">
   <img height="150em" src="https://meu-perfil-stats.vercel.app/api?username=FocaChu&show_icons=true&theme=dracula&hide_border=true"/>
-  <img height="150em" src="https://meu-perfil-stats.vercel.app/api/top-langs/?username=FocaChu&layout=compact&langs_count=6&theme=dracula&hide_border=true"/>
+  <img height="150em" src="https://github-stats-extended.vercel.app/api?username=FocaChu&theme=dracula"/>
 </div>
